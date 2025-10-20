@@ -1,0 +1,123 @@
+/*
+    RESET BÁSICO E CONFIGURAÇÕES GLOBAIS
+*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* Facilita o cálculo de largura e altura */
+}
+
+:root {
+  /* Cores do tema (Dark Mode) */
+  --cor-fundo-principal: #0A192F; /* Azul escuro quase preto */
+  --cor-texto-claro: #ccd6f6; /* Texto principal (um cinza azulado claro) */
+  --cor-texto-secundario: #8892b0; /* Texto secundário e parágrafos */
+  --cor-destaque: #5CEBFF; /* Azul ciano vibrante para links, títulos e ícones */
+  --cor-secundaria: #112240; /* Cor para fundos de cards ou seções internas */
+  --font-principal: 'Arial', sans-serif; /* Use a fonte que você preferir (importar se for do Google Fonts) */
+}
+
+body {
+  background-color: var(--cor-fundo-principal);
+  color: var(--cor-texto-claro);
+  font-family: var(--font-principal);
+  line-height: 1.6; /* Melhora a leitura dos parágrafos */
+  padding: 20px;
+}
+
+/*
+  ESTILO DO CABEÇALHO (HEADER)
+*/
+header {
+  display: flex;
+  justify-content: center; /* Centraliza o cabeçalho na tela */
+  align-items: center;
+  padding: 20px 0;
+}
+
+.nav-brand {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.nav-brand h1 {
+  font-size: 2.5rem;
+  color: var(--cor-destaque); /* Nome em cor de destaque */
+  margin-bottom: 0.2rem;
+}
+
+.nav-brand p {
+  font-size: 1.2rem;
+  color: var(--cor-texto-claro);
+  font-weight: 300;
+}
+
+/*
+  ESTILO DO CONTEÚDO PRINCIPAL
+*/
+main {
+  max-width: 800px; /* Limita a largura para melhor leitura em telas grandes */
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* TÍTULOS DE SEÇÃO */
+h2 {
+  font-size: 2rem;
+  color: var(--cor-destaque);
+  margin-top: 3rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid var(--cor-secundaria); /* Linha sutil para separar */
+  padding-bottom: 5px;
+}
+
+h3 {
+  color: var(--cor-texto-claro);
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+p {
+  color: var(--cor-texto-secundario);
+  margin-bottom: 1rem;
+}
+
+
+/*
+  ESTILO DO AVATAR E PERFIL
+*/
+.profile-avatar {
+  text-align: center;
+  margin: 3rem 0;
+}
+
+.avatar-image {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--cor-destaque); /* Borda em cor de destaque */
+}
+
+/* Se você usar um emoji no HTML, descomente o bloco a seguir */
+/*
+.avatar-emoji {
+  font-size: 8rem;
+  color: var(--cor-destaque); 
+  display: inline-block;
+}
+*/
+
+/*
+  ESTILO DAS HABILIDADES (SKILLS)
+*/
+.skills-category p {
+  background-color: var(--cor-secundaria);
+  padding: 10px 15px;
+  border-radius: 5px;
+  display: inline-block; /* Faz o fundo envolver o texto */
+  font-weight: bold;
+  color: var(--cor-destaque); /* Cor de destaque para as tecnologias */
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
